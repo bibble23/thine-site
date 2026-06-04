@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:github.com)",
+      "WebFetch(domain:raw.githubusercontent.com)",
+      "Bash(node -e \"const p=require\\('./node_modules/framer-motion/package.json'\\); console.log\\('framer-motion', p.version\\)\")",
+      "Bash(node -e \"const p=require\\('./node_modules/gsap/package.json'\\); console.log\\('gsap', p.version\\)\")",
+      "Bash(node -e \"const p=require\\('./node_modules/lucide-react/package.json'\\); console.log\\('lucide-react', p.version\\)\")",
+      "Bash(curl -s http://localhost:5173)",
+      "Bash(npm run *)",
+      "Bash(pkill -f \"vite\")"
+    ]
+  },
+  "enabledMcpjsonServers": [
+    "stitch"
+  ]
+}
